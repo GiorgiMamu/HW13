@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of Computing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles/styles.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Computing History 101</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pioneers">Pioneers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#video">Learn</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Ask Question</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section id="home" class="first-section">
+    <div class="binary-bg">
+        0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 0 1 1 0 1<br>
+        1 0 1 0 0 1 0 1 1 0 0 1 0 1 0 1 0 0 1 0<br>
+        0 1 1 0 1 0 1 0 0 1 1 0 1 0 1 0 1 1 0 1<br>
+        1 0 0 1 0 1 0 1 1 0 0 1 0 1 0 1 0 0 1 0<br>
+        0 1 1 0 1 0 1 0 0 1 1 0 1 0 1 0 1 1 0 1
+    </div>
+    <div class="container first_section-content">
+        <h1 class="display-3">The History of Computing</h1>
+        <p class="lead">From 0s and 1s to Artificial Intelligence</p>
+        <button class="btn btn-primary btn-lg mt-3" data-bs-toggle="modal" data-bs-target="#infoModal" >Discover More</button>
+    </div>
+</section>
+
+<section id="timeline" class="bg-light">
+    <div class="container">
+        <h2 class="section-title">Journey Through Time</h2>
+        <div id="computerCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#computerCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#computerCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#computerCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-slide bg-dark text-white">
+                        <h3>1940s - The Beginning</h3>
+                        <p>ENIAC: First general-purpose electronic computer</p>
+                        <p class="binary-text">01001000 01001001</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide bg-secondary text-white">
+                        <h3>1970s - Personal Computing Era</h3>
+                        <p>Apple, Microsoft, and the PC revolution begins</p>
+                        <p class="binary-text">01010000 01000011</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide bg-info text-white">
+                        <h3>2000s - Modern Computing</h3>
+                        <p>Internet, smartphones, cloud computing, and AI</p>
+                        <p class="binary-text">01000001 01001001</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#computerCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#computerCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="pioneers">
+    <div class="container">
+        <h2 class="section-title">Computing Pioneers</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="img/alan.jpg" class="card-img-top" alt="Alan Turing">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Alan Turing</h5>
+                        <p class="card-text">Father of computer science and artificial intelligence. Created the Turing Machine concept.</p>
+                        <button class="btn btn-primary" onclick="window.open('https://en.wikipedia.org/wiki/Alan_Turing', '_blank')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="img/ada.jpg" class="card-img-top" alt="Ada Lovelace">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Ada Lovelace</h5>
+                        <p class="card-text">First computer programmer. Wrote the first algorithm for Charles Babbage's machine.</p>
+                        <button class="btn btn-primary" onclick="window.open('https://en.wikipedia.org/wiki/Ada_Lovelace', '_blank')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="img/grace.jpg" class="card-img-top" alt="Grace Hopper">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Grace Hopper</h5>
+                        <p class="card-text">Developed the first compiler and popularized machine-independent programming languages.</p>
+                        <button class="btn btn-primary" onclick="window.open('https://en.wikipedia.org/wiki/Grace_Hopper', '_blank')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="video" class="bg-light">
+    <div class="container">
+        <h2 class="section-title">Watch & Learn</h2>
+        <div class="text-center mb-3">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/O5nskjZ_GoI" title="Computer History" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Ask a Question</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="question" class="form-label">Your Question</label>
+                        <textarea class="form-control" id="question" rows="4" placeholder="Ask anything about computing history..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit Question</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="infoModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Welcome to Computing History!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Explore the fascinating journey of computers from mechanical calculators to modern AI systems.</p>
+                <p><strong>Did you know?</strong> The first computer bug was an actual moth found in a computer in 1947!</p>
+                <p class="modal-binary">
+                    01001100 01100101 01100001 01110010 01101110<br>
+                    (Binary for "Learn")
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary"
+                        onclick="window.open('https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo', '_blank')">
+                    Start Learning!
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Computing History. All rights reserved.</p>
+        <p>From 0s and 1s to the Future 🖥️</p>
+        <p class="footer-binary">01010100 01101000 01100001 01101110 01101011 01110011</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
